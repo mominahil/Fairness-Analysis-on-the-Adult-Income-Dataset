@@ -92,8 +92,8 @@ Bias mitigation significantly reduces gender-based disparity in positive predict
 
 ### 8. Key Takeaways
 
-| Metric | Finding | Severity |
-|--------|---------|----------|
+| Metric | Finding |
+|--------|---------|
 | Accuracy Gap | 11.38% (favors females) |
 | Recall Gap | 8.84% (disfavors females) |
 | DPD | 18.19% → 4.61% (after mitigation) |
